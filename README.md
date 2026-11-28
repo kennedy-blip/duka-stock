@@ -12,6 +12,7 @@ Offline-first retail inventory, customer credit (deni), POS and till reconciliat
 
 ## Run locally
 ```bash
+flutter create . --platforms=android,web
 flutter pub get
 flutter run
 ``
@@ -20,7 +21,7 @@ flutter run
 ```bash
 flutter build web --release --wasm
 ``
-Deploy the generated `build/web` directory as a static site. Configure Vercel build command as `flutter build web --release --wasm` and output directory as `build/web`; use a Flutter-enabled build environment or build in GitHub Actions and deploy the artifact.
+Generate the platform scaffolding once with `flutter create . --platforms=android,web`, then deploy the generated `build/web` directory as a static site. Configure Vercel build command as `flutter build web --release --wasm` and output directory as `build/web`; use a Flutter-enabled build environment or build in GitHub Actions and deploy the artifact.
 
 ## Android
 ```bash
